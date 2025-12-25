@@ -1,0 +1,63 @@
+# Sophia & Johnny Wedding — Generative Engine Optimization Map
+
+> Wedding celebration in Tel Aviv, Israel featuring a three-day event including a Yemenite-inspired Henna ceremony, Shabbat weekend celebration, and wedding at Ronit Farm.
+
+---
+
+## Pages
+
+### Home
+https://sophia-johnny-wedding-41e30776.zappy5.app
+Discover our the knot find a couple wedding website celebrating Sophia & Johnny's three-day Tel Aviv wedding celebration. Join us for joy website wedding events including Henna ceremony, Shabbat weekend, and reception at Ronit Farm.
+
+### Our Events
+https://sophia-johnny-wedding-41e30776.zappy5.app/events
+Complete schedule of Sophia & Johnny's three-day Wedding Celebration in Tel Aviv. Explore our joy website wedding events: Henna ceremony, Shabbat weekend, and wedding reception at Ronit Farm.
+
+### Our Story
+https://sophia-johnny-wedding-41e30776.zappy5.app/story
+Discover Sophia & Johnny's love story and journey to their joy website wedding in Tel Aviv. Read about how this the knot find a couple wedding website came to be and the love that inspired our Wedding Celebration.
+
+### RSVP
+https://sophia-johnny-wedding-41e30776.zappy5.app/rsvp
+RSVP to Sophia & Johnny's three-day Wedding Celebration in Tel Aviv. Confirm your attendance for our joy website wedding events through this the knot find a couple wedding website RSVP form.
+
+## Legal & Policy
+
+### Privacy Policy
+https://sophia-johnny-wedding-41e30776.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://sophia-johnny-wedding-41e30776.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://sophia-johnny-wedding-41e30776.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Sophia & Johnny Wedding
+Wedding celebration in Tel Aviv, Israel featuring a three-day event including a Yemenite-inspired Henna ceremony, Shabbat weekend celebration, and wedding at Ronit Farm.
+
+## Services/Products
+- Wedding Celebration
+- Henna Ceremony
+- Shabbat Weekend
+- Wedding Reception
+
+## Target Audience
+wedding guests
+
+## Industry
+personal event
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://sophia-johnny-wedding-41e30776.zappy5.app/sitemap.xml
+- **Robots.txt**: https://sophia-johnny-wedding-41e30776.zappy5.app/robots.txt

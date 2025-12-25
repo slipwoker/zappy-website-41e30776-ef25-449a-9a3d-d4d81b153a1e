@@ -1,0 +1,623 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover our the knot find a couple wedding website celebrating Sophia & Johnny's three-day Tel Aviv wedding celebration. Join us for joy website wedding events including Henna ceremony, Shabbat weekend, and reception at Ronit Farm.">
+  <meta name="keywords" content="the knot find a couple wedding website, joy website wedding, wedding website, Wedding Celebration">
+  <title>Celebrate Our Love Story — Sophia & Johnny Wedding</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+      direction: ltr !important;
+    }
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '41e30776-ef25-449a-9a3d-d4d81b153a1e',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+
+    <style id="zappy-mobile-submenu-styles">
+      /* Mobile submenu accordion styles */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu {
+          position: static !important;
+          transform: none !important;
+          box-shadow: none !important;
+          background: transparent !important;
+          margin-top: 0 !important;
+          max-height: 0;
+          overflow: hidden;
+          opacity: 0;
+          visibility: hidden;
+          transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease, padding 0.3s ease;
+          padding: 0 !important;
+          border-radius: 0 !important;
+        }
+        .sub-menu.mobile-expanded {
+          max-height: 500px !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          padding: 8px 0 8px 16px !important;
+        }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded, html[lang="ar"] .sub-menu.mobile-expanded {
+          padding: 8px 16px 8px 0 !important;
+        }
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu {
+          opacity: 0; visibility: hidden; pointer-events: none;
+        }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded {
+          opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;
+        }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) {
+          display: flex !important; flex-wrap: wrap !important; align-items: center !important;
+        }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a {
+          flex: 1 !important;
+        }
+        .mobile-submenu-toggle {
+          display: flex !important; align-items: center !important; justify-content: center !important;
+          width: 44px !important; height: 44px !important; background: transparent !important;
+          border: none !important; cursor: pointer !important; padding: 0 !important; margin: 0 !important;
+          flex-shrink: 0 !important; -webkit-tap-highlight-color: transparent;
+        }
+        .mobile-submenu-toggle::after {
+          content: '' !important; display: block !important; width: 0 !important; height: 0 !important;
+          border-left: 6px solid transparent !important; border-right: 6px solid transparent !important;
+          border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important;
+        }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu, .navbar li:has(.sub-menu) > .sub-menu, #navMenu li:has(.sub-menu) > .sub-menu {
+          flex-basis: 100% !important; width: 100% !important;
+        }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; font-size: 14px !important; }
+        .sub-menu a:hover { background-color: transparent !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>Happily created by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a></p>
+</div>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand">
+        <a href="/" class="logo-link">
+          <img src="/assets/sophia-johnny-wedding-personal-event-logo.webp" alt="Sophia & Johnny Wedding" class="logo" />
+        </a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+      </button>
+      <button class="phone-header-btn" aria-label="Call us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="/events">Our Events</a></li>
+        <li><a href="/story">Our Story</a></li>
+      </ul>
+      <div class="nav-cta-container">
+        <li class="nav-cta-item">
+          <a href="/rsvp" class="nav-cta-btn">RSVP</a>
+        </li>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-cinematic" id="hero">
+    <div class="hero-overlay"></div>
+    <img data-placeholder="hero-1" data-context="Romantic panoramic sunset view of Tel Aviv White City architecture with Jaffa coastline, golden hour lighting, elegant couple silhouette in foreground" src="/assets/sophia-johnny-wedding-personal-event-hero-hero-1.webp" alt="Sophia and Johnny wedding celebration in Tel Aviv" class="hero-img">
+    <div class="hero-content">
+      <h1>Sophia &amp; Johnny</h1>
+      <div class="hero-divider"></div>
+      <h3>A Three-Day Celebration in Tel Aviv</h3>
+      <p class="hero-date">May 2024 | Tel Aviv, Israel</p>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="welcome-section">
+    <div class="container">
+      <div class="welcome-content">
+        <h2>Welcome to Our Wedding Celebration</h2>
+        <div class="welcome-text">
+          <p>We invite you to join us for a three-day wedding celebration that honors our love story and the beautiful cultures that have shaped us. Our joy website wedding brings together tradition, elegance, and the vibrant spirit of Tel Aviv in an unforgettable experience.</p>
+          <p>From the intimate Yemenite-inspired Henna ceremony to the joyful Shabbat weekend celebration, and culminating in our wedding reception at the stunning Ronit Farm, each moment has been thoughtfully crafted to share our journey with those we love most. This the knot find a couple wedding website serves as your guide to our celebration, providing all the details you need to be part of our special days.</p>
+          <p>Our Wedding Celebration reflects the quiet elegance and editorial narrative we've envisioned, inspired by Tel Aviv's iconic White City architecture and the warm, golden hues of Jaffa's ancient streets. Every detail, from the watercolor-inspired design to the carefully curated events, tells the story of two souls coming together in love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="events-preview">
+    <div class="container">
+      <h2>Our Three-Day Celebration</h2>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-image-wrapper">
+            <img data-placeholder="service-1" data-context="Elegant Yemenite Henna ceremony setup with traditional decorative elements, warm candlelight, intricate henna patterns, cultural textiles and cushions" src="/assets/sophia-johnny-wedding-personal-event-service-service-1.webp" alt="Yemenite-inspired Henna ceremony celebration" class="event-img">
+          </div>
+          <div class="event-content">
+            <h3>Henna Ceremony</h3>
+            <p class="event-date">Thursday Evening</p>
+            <p>Join us for an intimate Yemenite-inspired Henna ceremony, a beautiful tradition celebrating love and new beginnings. This joy website wedding event features traditional music, henna artistry, and the warm embrace of family and close friends in a setting adorned with cultural elegance.</p>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <div class="event-image-wrapper">
+            <img data-placeholder="service-2" data-context="Joyful Shabbat celebration table setting with challah bread, wine, candles, elegant white linens, Tel Aviv sunset backdrop through windows" src="/assets/sophia-johnny-wedding-personal-event-service-service-2.webp" alt="Shabbat weekend celebration gathering" class="event-img">
+          </div>
+          <div class="event-content">
+            <h3>Shabbat Weekend</h3>
+            <p class="event-date">Friday to Saturday</p>
+            <p>Experience the peaceful beauty of Shabbat with us as we gather for a weekend of rest, reflection, and celebration. Our Wedding Celebration continues with traditional Friday night dinner, Saturday morning services, and an afternoon of connection and joy with our loved ones.</p>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <div class="event-image-wrapper">
+            <img data-placeholder="service-3" data-context="Elegant outdoor wedding reception at Ronit Farm with string lights, long banquet tables, lush greenery, golden hour lighting, romantic atmosphere" src="/assets/sophia-johnny-wedding-personal-event-service-service-3.webp" alt="Wedding reception at Ronit Farm venue" class="event-img">
+          </div>
+          <div class="event-content">
+            <h3>Wedding Reception</h3>
+            <p class="event-date">Sunday Evening</p>
+            <p>Our celebration culminates at Ronit Farm, a breathtaking venue that perfectly captures the essence of our love story. This the knot find a couple wedding website moment brings together all we cherish: beautiful surroundings, exceptional cuisine, live music, and the company of everyone who has touched our lives.</p>
+          </div>
+        </div>
+      </div>
+      <div class="cta-center">
+        <a href="/events" class="btn-primary">View Full Event Schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="venue-highlight">
+    <div class="container">
+      <div class="venue-split">
+        <div class="venue-image">
+          <img data-placeholder="service-4" data-context="Scenic view of Ronit Farm wedding venue with rustic elegance, natural landscape, sunset lighting, outdoor ceremony space with floral arrangements" src="/assets/sophia-johnny-wedding-personal-event-service-service-4.webp" alt="Ronit Farm wedding venue in Tel Aviv" class="venue-img">
+        </div>
+        <div class="venue-content">
+          <h2>Ronit Farm</h2>
+          <p>Our wedding reception takes place at Ronit Farm, an enchanting venue nestled in the heart of Israel's landscape. This carefully chosen location embodies the joy website wedding aesthetic we've always dreamed of—a perfect blend of natural beauty, rustic charm, and sophisticated elegance.</p>
+          <p>The farm's sprawling grounds, mature trees, and thoughtfully designed spaces create an atmosphere of tranquil celebration. As the sun sets and string lights illuminate the evening, our guests will experience the magic of a Wedding Celebration that honors both tradition and contemporary style.</p>
+          <p>Every corner of Ronit Farm tells a story, from the ceremony area framed by nature to the reception space where we'll dance under the stars. This venue represents the beginning of our new chapter together, surrounded by the people and places we love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tel-aviv-inspiration">
+    <div class="container">
+      <h2>Tel Aviv: Our Celebration's Heart</h2>
+      <div class="inspiration-grid">
+        <div class="inspiration-item">
+          <img data-placeholder="service-5" data-context="Tel Aviv White City Bauhaus architecture with clean lines, white facades, curved balconies, Mediterranean light, architectural photography style" src="/assets/sophia-johnny-wedding-personal-event-service-service-5.webp" alt="Tel Aviv White City architecture inspiration" class="inspiration-img">
+          <div class="inspiration-overlay">
+            <h3>White City Elegance</h3>
+            <p>The clean lines and timeless beauty of Tel Aviv's Bauhaus architecture inspire our celebration's aesthetic</p>
+          </div>
+        </div>
+        <div class="inspiration-item">
+          <img data-placeholder="service-6" data-context="Ancient Jaffa port at golden hour with warm stone buildings, narrow streets, Mediterranean Sea view, romantic sunset lighting" src="/assets/sophia-johnny-wedding-personal-event-service-service-6.webp" alt="Jaffa coastal inspiration for wedding" class="inspiration-img">
+          <div class="inspiration-overlay">
+            <h3>Jaffa's Golden Warmth</h3>
+            <p>The ancient port city's warm hues and romantic atmosphere infuse our celebration with cultural richness</p>
+          </div>
+        </div>
+      </div>
+      <div class="inspiration-text">
+        <p>Our the knot find a couple wedding website draws inspiration from Tel Aviv's unique character—where modern sophistication meets ancient tradition, where Mediterranean light dances on white facades, and where every street corner tells a story. This city has witnessed countless love stories, and now it becomes the backdrop for ours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rsvp-preview">
+    <div class="container">
+      <div class="rsvp-content">
+        <h2>Join Our Celebration</h2>
+        <p>Your presence would mean the world to us. Please let us know if you can join our three-day Wedding Celebration by responding through our joy website wedding RSVP system. We've made it easy for you to confirm your attendance for each event and share any special requirements or messages.</p>
+        <a href="/rsvp" class="btn-primary">RSVP Now</a>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/[whatsapp_handle]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 Sophia & Johnny Wedding. All rights reserved.</p>
+          </div>
+          <div class="footer-social"><a href="https://facebook.com/[facebook_handle]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com/[instagram_handle]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="/privacy" aria-label="Privacy Policy">
+              Privacy Policy
+            </a>
+            <span class="separator">|</span>
+            <a href="/accessibility" aria-label="Accessibility">
+              Accessibility
+            </a>
+            <span class="separator">|</span>
+            <a href="/terms" aria-label="Terms & Conditions">
+              Terms & Conditions
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>Generated by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Zappy</a></p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = '41e30776-ef25-449a-9a3d-d4d81b153a1e';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          // Use dynamic announcement content if available
+          if (data.announcement && data.announcement.html) {
+            header.innerHTML = data.announcement.html;
+          }
+          // Apply fixed positioning styles inline (works for existing sites too)
+          header.style.cssText = 'position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99999 !important; display: flex !important; justify-content: center !important; align-items: center !important; text-align: center !important; box-sizing: border-box !important;';
+          // Fix child elements that might have position: fixed from old CSS
+          var children = header.querySelectorAll('*');
+          for (var i = 0; i < children.length; i++) {
+            children[i].style.position = 'static';
+          }
+          // Get header height
+          var headerHeight = header.offsetHeight;
+          // Find and fix navbar to be fixed as well (prevents gap at top of page)
+          var navSelectors = ['nav', '.navbar', '.nav'];
+          var navbar = null;
+          for (var j = 0; j < navSelectors.length; j++) {
+            navbar = document.querySelector(navSelectors[j]);
+            if (navbar && navbar.id !== 'zappy-attribution-header') break;
+            navbar = null;
+          }
+          if (navbar) {
+            var navbarHeight = navbar.offsetHeight;
+            navbar.style.cssText += '; position: fixed !important; top: ' + headerHeight + 'px !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99998 !important;';
+            document.body.style.paddingTop = (headerHeight + navbarHeight) + 'px';
+          } else {
+            document.body.style.paddingTop = headerHeight + 'px';
+          }
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+    })();
+    </script>
+    <script src="/script.js"></script>
+</body></html>

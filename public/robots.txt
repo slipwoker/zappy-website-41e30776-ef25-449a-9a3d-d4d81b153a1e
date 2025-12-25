@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sophia-johnny-wedding-41e30776.zappy5.app/sitemap.xml
